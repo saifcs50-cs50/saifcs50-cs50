@@ -23,5 +23,4 @@ test it on my own phones and Mac, and fix what breaks. Each README lists what wo
 | [Hill Game](https://github.com/saifcs50-cs50/hill-game) | Offline hill-climb racer for Android with spring-suspension physics and four stages; all art and sound are made in code (prototype) | Godot 4, GDScript |
 | [Class Buzz](https://github.com/saifcs50-cs50/class-buzz) | Buzzes your watch or phone five minutes before each class, from a calendar feed | Kotlin, Android |
 | [PhoneProof](https://github.com/saifcs50-cs50/phoneproof) | Tests a used phone's hardware, grades it and writes a signed PDF report (early stage) | Kotlin, Android |
-| [ytm](https://github.com/saifcs50-cs50/ytm-downloader) | Downloads YouTube Music playlists as tagged audio files with cover art | Python, PowerShell |
 | [SmartBudget](https://github.com/saifcs50-cs50/smartbudget) | Builds a 22-sheet personal budget workbook with debt payoff and sinking funds | Python, openpyxl |
